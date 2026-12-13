@@ -1,11 +1,5 @@
 <!-- ═══════════════ HEADER (animated wave) ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Sudharrshan%20S&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=32&desc=SOC%20Analyst%20%28L1%20%26%20L2%29%20%7C%20SAP%20%26%20Full-Stack%20Engineer%20%7C%20AI&descAlignY=62&descSize=17" alt="Sudharrshan S" />
-
-<div align="center">
-  <a href="https://sudharrshan.onrender.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3200&pause=900&color=2EE6C5&center=true&vCenter=true&width=820&height=60&lines=Hey%2C+I'm+Sudharrshan+%F0%9F%91%8B;SOC+Analyst+%28L1+%26+L2%29+%C2%B7+Microsoft+Defender+XDR;Hunting+threats+with+KQL+%F0%9F%94%8E;SAP+%26+Full-Stack+Engineer+%C2%B7+7+SAP-integrated+portals;Building+AI+agents+%F0%9F%A4%96;My+portfolio+builds+itself+%E2%AC%87+click+to+watch" alt="Typing SVG" />
-  </a>
-</div>
+<img width="100%" src="https://raw.githubusercontent.com/mrtechdynamo23/mrtechdynamo23/main/banner.svg" alt="Sudharrshan S - SOC Analyst, SAP and Full-Stack Engineer" />
 
 <p align="center">
   <a href="https://sudharrshan.onrender.com"><img src="https://img.shields.io/badge/Portfolio-sudharrshan.onrender.com-2EE6C5?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
@@ -294,8 +288,4 @@ graph LR
 [![GitHub](https://img.shields.io/badge/GitHub-mrtechdynamo23-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrtechdynamo23)
 [![Instagram](https://img.shields.io/badge/Instagram-sudharrshan__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sudharrshan__)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=700&lines=Always+up+for+a+conversation+about+security+%26+SAP;Open+to+collaborate+%26+innovate+%F0%9F%9A%80" alt="Footer typing" />
-
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
