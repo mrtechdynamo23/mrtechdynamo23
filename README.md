@@ -1,5 +1,5 @@
 <!-- ═══════════════ HEADER (animated wave) ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2ee6c5,50:60a5fa,100:ff7a59&height=230&section=header&text=Sudharrshan%20S&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=SOC%20Analyst%20%28L1%20%26%20L2%29%20%7C%20SAP%20%26%20Full-Stack%20Engineer%20%7C%20AI&descAlignY=58&descSize=18" alt="Sudharrshan S" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Sudharrshan%20S&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=32&desc=SOC%20Analyst%20%28L1%20%26%20L2%29%20%7C%20SAP%20%26%20Full-Stack%20Engineer%20%7C%20AI&descAlignY=62&descSize=17" alt="Sudharrshan S" />
 
 <div align="center">
   <a href="https://sudharrshan.onrender.com">
@@ -22,7 +22,7 @@
   <img src="https://komarev.com/ghpvc/?username=mrtechdynamo23&label=Profile%20Views&color=2ee6c5&style=for-the-badge" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🧑‍💻 About Me
 
@@ -60,7 +60,7 @@ I work at the point where **security operations** meets **enterprise engineering
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🐝 My Portfolio Builds Itself
 
@@ -72,7 +72,7 @@ I rebuilt my portfolio in the **"swarm rebuild"** style: three AI agents (`SOC·
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🛠️ Tech Stack
 
@@ -108,7 +108,7 @@ I rebuilt my portfolio in the **"swarm rebuild"** style: three AI agents (`SOC·
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🗺️ My Journey
 
@@ -125,7 +125,7 @@ graph LR
     style E fill:#0d1117,stroke:#2ee6c5,color:#2ee6c5
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 📊 GitHub Stats
 
@@ -162,7 +162,7 @@ graph LR
 
 > *Computed live from real GitHub activity. Trophies fill in as commits, repos and stars grow.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 💼 Work Experience
 
@@ -201,7 +201,7 @@ graph LR
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🚀 Featured Projects
 
@@ -223,7 +223,7 @@ graph LR
 
 > 💡 *More on GitHub: [see all repositories](https://github.com/mrtechdynamo23?tab=repositories).*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🎯 Certifications & Achievements
 
@@ -247,7 +247,7 @@ graph LR
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🎓 Education
 
@@ -261,7 +261,7 @@ graph LR
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 🌍 Languages
 
@@ -282,7 +282,7 @@ graph LR
 🏗️  System Design     → Scalability, microservices, database optimization
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2ee6c5,100:60a5fa&height=2" />
+---
 
 ## 📬 Connect With Me
 
@@ -298,4 +298,4 @@ graph LR
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2ee6c5,50:60a5fa,100:ff7a59&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
